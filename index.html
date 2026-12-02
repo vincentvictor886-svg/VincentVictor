@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vincent Victor – Full Stack Developer in Lagos</title>
+<meta name="description" content="Vincent Victor is a full stack developer in Lagos who builds fast, clean, mobile-friendly websites and web apps that help businesses get more customers.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Vincent Victor","jobTitle":"Full Stack Developer","email":"vincentvictor886@gmail.com","telephone":"+2348021376899","address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"}}
+</script>
+<style>
+:root{
+  --bg:#f5f8fc; --card:#ffffff; --ink:#0f1c2e; --muted:#4a5a70; --blue:#1f6feb; --blue-ink:#ffffff;
+  --navy:#0c1a30; --chip:#dbe8fb; --line:#d6e0ee;
+  --font:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b1424; --card:#122038; --ink:#eaf1fb; --muted:#a8b7cc; --blue:#5b9dff; --blue-ink:#07111f; --navy:#060d19; --chip:#1b3157; --line:#243a5e; color-scheme:dark}
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;font:400 1.05rem/1.65 var(--font);background:var(--bg);color:var(--ink)}
+a{color:var(--blue)}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,62rem);margin-inline:auto}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,4vw,2.1rem);margin-bottom:1.4rem}
+section{padding-block:clamp(2.2rem,5vw,4rem)}
+.skip{position:absolute;left:-999px;background:var(--blue);color:var(--blue-ink);padding:.6rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.8rem}
+.brand{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:.95rem}
+.brand img{width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid var(--blue);object-fit:contain;padding:2px;background:#f8f9fa}
+nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+nav a{color:#dbe6f5;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:center}
+.photo{margin:0;position:relative;width:clamp(11rem,26vw,16rem)}
+.photo img{width:100%;aspect-ratio:1;border-radius:50%;object-fit:contain;padding:.5rem;border:6px solid var(--blue);background:#f8f9fa}
+.status{position:absolute;left:50%;bottom:-.9rem;transform:translateX(-50%);white-space:nowrap;background:var(--blue);color:var(--blue-ink);font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px}
+.status::before{content:"";display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:currentColor;margin-right:.45rem}
+.hello{margin:0;color:var(--muted);font-size:1.1rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4.2rem);font-weight:800;letter-spacing:-.02em}
+.role{display:block;color:var(--blue)}
+.lede{max-width:34rem;color:var(--muted);font-size:1.15rem;margin:1rem 0 1.6rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:.6rem;font-weight:700;text-decoration:none;border:2px solid var(--blue)}
+.btn.primary{background:var(--blue);color:var(--blue-ink)}
+.btn.ghost{color:var(--blue)}
+.btn:hover{filter:brightness(1.1)}
+
+/* about + projects + skills */
+.about p{max-width:42rem;margin:0}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.3rem}
+article.project{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:.8rem;padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+article.project h3{font-size:1.2rem}
+article.project p{margin:0;color:var(--muted);font-size:1rem}
+.tech{margin-top:auto !important;font-size:.92rem !important;color:var(--ink) !important}
+.skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.skills li{background:var(--chip);padding:.4rem 1rem;border-radius:999px;font-weight:600;font-size:.95rem}
+
+/* contact */
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:clamp(1.4rem,4vw,2.4rem)}
+.contact-box p{margin:0 0 1rem;color:var(--muted)}
+address{font-style:normal;display:grid;gap:.4rem;margin-bottom:1.5rem}
+address strong{display:inline-block;min-width:5.5rem}
+.btn.wa{background:#1f9d55;border-color:#1f9d55;color:#fff}
+
+footer{background:var(--navy);color:#cfdbec;text-align:center;padding:1.6rem 1rem;font-size:.93rem}
+footer p{margin:0 0 .4rem}
+footer a{color:#8fc0ff}
+
+@media (max-width:700px){
+  .hero .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .lede{margin-inline:auto}
+  .actions{justify-content:center}
+  .photo{margin-bottom:1rem}
+  nav ul{gap:.8rem}
+  nav a{font-size:.85rem}
+  .brand span{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Vincent Victor, home">
+      <!-- Keep logo.jpg in the same folder as this file -->
+      <img alt="" width="36" height="36" src="logo.jpg">
+      <span>Vincent Victor</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <figure class="photo">
+        <img alt="Vincent Victor web developer logo" width="256" height="256" src="logo.jpg">
+        <figcaption class="status">Available for work</figcaption>
+      </figure>
+      <div>
+        <p class="hello">Hello, I’m</p>
+        <h1 id="hero-title">Vincent Victor <span class="role">Full Stack Developer</span></h1>
+        <p class="lede">I build fast, clean and mobile-friendly websites and web apps that help businesses get more customers.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View my work</a>
+          <a class="btn ghost" href="#contact">Hire me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title">About me</h2>
+      <p>I’m a full stack developer based in Lagos. I specialise in HTML, CSS, JavaScript, React, Node.js and Tailwind. I focus on creating websites that load fast, look professional on phone and desktop, and are easy for customers to use.</p>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 id="projects-title">My projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Business landing page</h3>
+          <p>A modern landing page for a small business with a WhatsApp order button. Increased enquiries by 40%.</p>
+          <p class="tech"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        </article>
+        <article class="project">
+          <h3>Portfolio website</h3>
+          <p>A personal portfolio with projects, skills and a contact form. Fully responsive and SEO friendly.</p>
+          <p class="tech"><strong>Tech:</strong> React, Tailwind</p>
+        </article>
+        <article class="project">
+          <h3>Church / school website</h3>
+          <p>A clean website with events, a gallery and a donation section. Easy to update.</p>
+          <p class="tech"><strong>Tech:</strong> HTML, CSS, JavaScript, Node.js</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <h2 id="skills-title">Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Node.js</li>
+        <li>Tailwind CSS</li><li>Git &amp; GitHub</li><li>Responsive design</li><li>SEO</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2 id="contact-title">Let’s work together</h2>
+        <p>Need a website or web app? Message me now.</p>
+        <address>
+          <span><strong>Phone:</strong> <a href="tel:+2348021376899">0802 137 6899</a></span>
+          <span><strong>WhatsApp:</strong> <a href="https://wa.me/2348021376899" rel="noopener">Chat on WhatsApp</a></span>
+          <span><strong>Email:</strong> <a href="mailto:vincentvictor886@gmail.com">vincentvictor886@gmail.com</a></span>
+        </address>
+        <a class="btn wa" href="https://wa.me/2348021376899?text=Hello%20Vincent%2C%20I%20need%20a%20website." rel="noopener">Hire me on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <time datetime="2026">2026</time> Vincent Victor. Built with HTML &amp; CSS.</p>
+  <p><a href="#top">Back to top</a></p>
+</footer>
+</body>
+</html>
